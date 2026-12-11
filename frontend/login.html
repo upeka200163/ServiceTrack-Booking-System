@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ServiceTrack | Client Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="panda-container">
+    <div class="panda" id="panda">
+      <div class="ear left"></div>
+      <div class="ear right"></div>
+      <div class="face">
+        <div class="blush left"></div>
+        <div class="blush right"></div>
+        <div class="eye-patch left"><div class="eyeball"></div></div>
+        <div class="eye-patch right"><div class="eyeball"></div></div>
+        <div class="nose"></div>
+        <div class="mouth"></div>
+      </div>
+      <div class="hand left-hand"></div>
+      <div class="hand right-hand"></div>
+    </div>
+
+    <div class="card">
+      <h2>Welcome Back</h2>
+      <p class="subtitle">Login to manage your service bookings</p>
+
+      <div id="alert-box" class="alert hidden"></div>
+
+      <form id="login-form" novalidate>
+        <div class="field">
+          <i class="fa fa-envelope"></i>
+          <input type="email" id="email" name="email" placeholder="Enter Email Address" required>
+        </div>
+
+        <div class="field">
+          <i class="fa fa-lock"></i>
+          <input type="password" id="password" name="password" class="password-trigger" placeholder="Enter Password" required>
+        </div>
+
+        <div class="forgot"><a href="#reset" id="forgot-link">Forgot Password?</a></div>
+
+        <button type="submit" class="signup-btn" id="login-btn">LOGIN</button>
+      </form>
+
+      <p class="or">Or Login with</p>
+
+      <div class="social">
+        <button type="button" class="fb"><i class="fab fa-facebook-f"></i> Facebook</button>
+        <button type="button" class="gm"><i class="fa fa-envelope"></i> Google</button>
+      </div>
+
+      <p class="login-text">Don't have an account? <a href="signup.html">Sign Up Now</a></p>
+
+      <div class="feet-container">
+        <div class="foot"><div class="toes"></div></div>
+        <div class="foot"><div class="toes"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

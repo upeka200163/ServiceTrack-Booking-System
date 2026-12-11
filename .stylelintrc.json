@@ -1,0 +1,10 @@
+{
+  "extends": "stylelint-config-standard",
+  "rules": {
+    "color-hex-length": null,
+    "no-descending-specificity": null,
+    "selector-class-pattern": null,
+    "declaration-block-single-line-max-declarations": null,
+    "rule-empty-line-before": null
+  }
+}
