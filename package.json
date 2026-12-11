@@ -1,0 +1,15 @@
+{
+  "name": "servicetrack-booking-system",
+  "version": "1.0.0",
+  "description": "Freelance & Client Service Booking Portal with Panda UI",
+  "scripts": {
+    "lint:html": "htmlhint frontend/**/*.html",
+    "lint:css": "stylelint frontend/**/*.css",
+    "test:ci": "npm run lint:html && npm run lint:css"
+  },
+  "devDependencies": {
+    "htmlhint": "^1.1.4",
+    "stylelint": "^16.10.0",
+    "stylelint-config-standard": "^36.0.1"
+  }
+}
