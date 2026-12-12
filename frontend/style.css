@@ -7,191 +7,226 @@
 
 body {
   min-height: 100vh;
+  background-color: #F4C430;
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #F4C430;
-  padding: 30px 15px;
+  padding: 20px;
 }
 
 .panda-container {
-  width: 100%;
-  max-width: 400px;
   position: relative;
+  width: 100%;
+  max-width: 390px;
+  padding-top: 85px;
 }
 
 .panda {
-  width: 130px;
-  height: 110px;
+  width: 140px;
+  height: 115px;
   background: white;
-  border: 4px solid #2d2d3a;
-  border-radius: 50% 50% 45% 45%;
-  margin: 0 auto -15px;
-  position: relative;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
   z-index: 2;
+  border: 3px solid #2d2d3a;
 }
 
 .ear {
-  width: 40px;
-  height: 40px;
+  width: 42px;
+  height: 42px;
   background: #2d2d3a;
   border-radius: 50%;
   position: absolute;
-  top: -10px;
+  top: -12px;
   z-index: -1;
 }
 
-.ear.left { left: -5px; }
-.ear.right { right: -5px; }
+.ear.left { left: 4px; }
+.ear.right { right: 4px; }
+
+.face {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
 
 .eye-patch {
-  width: 32px;
-  height: 38px;
+  width: 34px;
+  height: 42px;
   background: #2d2d3a;
   border-radius: 50%;
   position: absolute;
-  top: 28px;
+  top: 32px;
 }
 
 .eye-patch.left {
-  left: 22px;
-  transform: rotate(10deg);
+  left: 24px;
+  transform: rotate(-18deg);
 }
 
 .eye-patch.right {
-  right: 22px;
-  transform: rotate(-10deg);
+  right: 24px;
+  transform: rotate(18deg);
 }
 
 .eyeball {
-  width: 10px;
-  height: 10px;
+  width: 12px;
+  height: 12px;
   background: white;
   border-radius: 50%;
   position: absolute;
-  top: 10px;
-  left: 10px;
+  top: 12px;
+  left: 11px;
 }
 
 .blush {
-  width: 20px;
-  height: 12px;
-  background: #ffb6c1;
+  width: 18px;
+  height: 10px;
+  background: #ff9aa2;
   border-radius: 50%;
   position: absolute;
-  top: 65px;
-  opacity: 0.8;
+  top: 66px;
 }
 
-.blush.left { left: 15px; }
-.blush.right { right: 15px; }
+.blush.left { left: 16px; }
+.blush.right { right: 16px; }
 
 .nose {
-  width: 14px;
-  height: 10px;
+  width: 16px;
+  height: 11px;
   background: #2d2d3a;
   border-radius: 50%;
   position: absolute;
-  top: 70px;
+  top: 64px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.mouth {
+  width: 24px;
+  height: 12px;
+  border-bottom: 3px solid #2d2d3a;
+  border-radius: 0 0 20px 20px;
+  position: absolute;
+  top: 74px;
   left: 50%;
   transform: translateX(-50%);
 }
 
 .hand {
-  width: 40px;
-  height: 50px;
+  width: 42px;
+  height: 56px;
   background: #2d2d3a;
-  border-radius: 15px;
+  border-radius: 22px;
   position: absolute;
-  bottom: -35px;
-  transition: 0.4s ease-in-out;
-  z-index: 5;
+  top: 88px;
+  transition: all 0.35s ease;
+  z-index: 4;
 }
 
-.left-hand { left: -20px; }
-.right-hand { right: -20px; }
+.left-hand { left: -12px; transform: rotate(20deg); }
+.right-hand { right: -12px; transform: rotate(-20deg); }
 
-.panda.look-away .left-hand {
-  transform: translateY(-85px) translateX(45px) rotate(25deg);
+.panda.cover-eyes .left-hand {
+  top: 32px;
+  left: 22px;
+  transform: rotate(145deg);
 }
 
-.panda.look-away .right-hand {
-  transform: translateY(-85px) translateX(-45px) rotate(-25deg);
+.panda.cover-eyes .right-hand {
+  top: 32px;
+  right: 22px;
+  transform: rotate(-145deg);
 }
 
 .card {
-  background: rgb(39 243 131);
-  padding: 40px 28px 45px;
-  border-radius: 15px;
-  box-shadow: 0 10px 30px rgb(0 0 0 / 12%);
+  background: white;
+  padding: 45px 28px 34px;
+  border-radius: 18px;
+  border-top: 8px solid rgb(39 243 131);
+  box-shadow: 0 15px 35px rgb(0 0 0 / 15%);
   text-align: center;
   position: relative;
-  z-index: 1;
 }
 
 .card h2 {
-  margin-bottom: 5px;
-  font-weight: 700;
+  margin-bottom: 6px;
   color: #2d2d3a;
+  font-size: 22px;
 }
 
 .subtitle {
   font-size: 13px;
-  color: #2d2d3a;
-  opacity: 0.8;
-  margin-bottom: 20px;
+  color: #666;
+  margin-bottom: 18px;
 }
 
 .alert {
-  padding: 10px;
+  padding: 10px 14px;
   border-radius: 8px;
   font-size: 13px;
-  margin-bottom: 12px;
-  font-weight: 600;
+  margin-bottom: 15px;
+  text-align: left;
+  font-weight: 500;
 }
 
 .alert.error {
-  background: #ffebee;
+  background-color: #ffebee;
   color: #c62828;
   border: 1px solid #ef9a9a;
 }
 
 .alert.success {
-  background: #e8f5e9;
+  background-color: #e8f5e9;
   color: #2e7d32;
   border: 1px solid #a5d6a7;
 }
 
-.hidden { display: none; }
-
-.field {
-  background: #f2f2f2;
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  padding: 12px;
-  margin-bottom: 12px;
-  border: 2px solid transparent;
-  transition: 0.2s;
+.hidden {
+  display: none;
 }
 
-.field:focus-within {
-  border-color: #0b4dbb;
-  background: #fff;
+.field {
+  position: relative;
+  margin-bottom: 14px;
 }
 
 .field i {
-  color: #666;
-  margin-right: 12px;
-  width: 16px;
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #777;
 }
 
 .field input {
-  border: none;
-  outline: none;
-  background: transparent;
   width: 100%;
+  padding: 12px 12px 12px 40px;
+  border-radius: 10px;
+  border: 2px solid #e0e0e0;
+  outline: none;
+  background: #f8f8f8;
   font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.field input:focus {
+  border-color: rgb(39 243 131);
+  background: white;
+}
+
+.forgot-row {
+  text-align: right;
+  margin-bottom: 14px;
+  font-size: 12px;
+}
+
+.forgot-row a {
+  color: #0b4dbb;
+  text-decoration: none;
 }
 
 .signup-btn {
@@ -202,37 +237,30 @@ body {
   background: #0b4dbb;
   color: white;
   font-weight: bold;
+  font-size: 15px;
   cursor: pointer;
-  margin: 10px 0;
-  transition: 0.2s;
+  margin-top: 4px;
+  transition: background 0.2s;
 }
 
-.signup-btn:hover { background: #083a8c; }
-.signup-btn:disabled { opacity: 0.7; cursor: not-allowed; }
-
-.forgot {
-  text-align: right;
-  font-size: 12px;
-  margin-bottom: 10px;
+.signup-btn:hover {
+  background: #083a8c;
 }
 
-.forgot a {
-  color: #2d2d3a;
-  text-decoration: none;
-  font-weight: 600;
+.signup-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
 }
 
 .or {
-  color: #2d2d3a;
-  opacity: 0.7;
-  margin: 12px 0;
+  margin: 16px 0 12px;
   font-size: 13px;
+  color: #777;
 }
 
 .social {
   display: flex;
   gap: 10px;
-  margin-top: 8px;
 }
 
 .social button {
@@ -241,18 +269,18 @@ body {
   border-radius: 8px;
   border: none;
   color: white;
+  font-weight: bold;
   cursor: pointer;
-  font-size: 12px;
-  font-weight: 600;
+  font-size: 13px;
 }
 
-.fb { background: #1877f2; }
-.gm { background: #e53935; }
+.fb { background: #3b5998; }
+.gm { background: #db4437; }
 
 .login-text {
-  margin-top: 15px;
+  margin-top: 16px;
   font-size: 13px;
-  color: #2d2d3a;
+  color: #444;
 }
 
 .login-text a {
@@ -263,32 +291,20 @@ body {
 
 .feet-container {
   position: absolute;
-  bottom: -25px;
-  left: 0;
-  width: 100%;
+  bottom: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 210px;
   display: flex;
-  justify-content: space-around;
-  pointer-events: none;
+  justify-content: space-between;
 }
 
 .foot {
-  width: 55px;
-  height: 60px;
+  width: 48px;
+  height: 36px;
   background: #2d2d3a;
-  border-radius: 20px 20px 25px 25px;
-  border: 4px solid #F4C430;
-  position: relative;
-}
-
-.toes {
-  width: 25px;
-  height: 25px;
-  background: rgb(255 255 255 / 20%);
   border-radius: 50%;
-  position: absolute;
-  bottom: 10px;
-  left: 50%;
-  transform: translateX(-50%);
+  position: relative;
 }
 
 .toes::before,
@@ -296,11 +312,21 @@ body {
   content: "";
   width: 10px;
   height: 10px;
-  background: rgb(255 255 255 / 20%);
+  background: white;
   border-radius: 50%;
   position: absolute;
-  top: -12px;
+  top: 8px;
 }
 
-.toes::before { left: -5px; }
-.toes::after { right: -5px; }
+.toes::before { left: 10px; }
+.toes::after { right: 10px; }
+
+@media (width <= 420px) {
+  .card {
+    padding: 40px 20px 28px;
+  }
+
+  .social {
+    flex-direction: column;
+  }
+}
