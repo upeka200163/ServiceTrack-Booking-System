@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ServiceTrack | Client Booking Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="brand">
+      <span class="panda-badge">🐼</span>
+      <div>
+        <h1>ServiceTrack</h1>
+        <small>Client Booking Portal</small>
+      </div>
+    </div>
+    <div class="nav-user">
+      <span id="welcome-user">Hello, Client</span>
+      <button type="button" id="logout-btn" class="logout-btn">
+        <i class="fa fa-sign-out-alt"></i> Logout
+      </button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="dash-alert" class="alert hidden"></div>
+
+    <div class="grid-layout">
+      <!-- Left: Book a Service -->
+      <section class="panel booking-panel">
+        <h2><i class="fa fa-calendar-plus"></i> Book a New Service</h2>
+        <p class="panel-sub">Select a service, date, and preferred time slot</p>
+
+        <form id="booking-form">
+          <div class="form-group">
+            <label for="serviceSelect">Select Service</label>
+            <select id="serviceSelect" required>
+              <option value="">Loading services...</option>
+            </select>
+            <p id="service-desc" class="service-hint"></p>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookingDate">Preferred Date</label>
+              <input type="date" id="bookingDate" required>
+            </div>
+
+            <div class="form-group">
+              <label for="timeSlot">Time Slot</label>
+              <select id="timeSlot" required>
+                <option value="">Select slot...</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Project / Requirement Notes (Optional)</label>
+            <textarea id="notes" rows="3" placeholder="Briefly describe what you need help with..."></textarea>
+          </div>
+
+          <button type="submit" class="primary-btn" id="book-btn">
+            <i class="fa fa-check-circle"></i> CONFIRM BOOKING
+          </button>
+        </form>
+      </section>
+
+      <!-- Right: Status Tracker -->
+      <section class="panel tracker-panel">
+        <div class="tracker-header">
+          <div>
+            <h2><i class="fa fa-tasks"></i> Appointment Status Tracker</h2>
+            <p class="panel-sub">Track live confirmation & progress of your bookings</p>
+          </div>
+          <button type="button" id="refresh-btn" class="icon-btn" title="Refresh Status">
+            <i class="fa fa-sync-alt"></i>
+          </button>
+        </div>
+
+        <div class="stats-bar">
+          <div class="stat-box">
+            <span id="stat-total">0</span>
+            <small>Total</small>
+          </div>
+          <div class="stat-box pending">
+            <span id="stat-pending">0</span>
+            <small>Pending</small>
+          </div>
+          <div class="stat-box confirmed">
+            <span id="stat-confirmed">0</span>
+            <small>Confirmed</small>
+          </div>
+        </div>
+
+        <div id="bookings-list" class="bookings-list">
+          <p class="empty-state">Loading your bookings...</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
