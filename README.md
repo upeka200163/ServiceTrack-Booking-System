@@ -1,112 +1,28 @@
-# 🐼 Interactive Panda Sign-Up Form
+# 🐼 ServiceTrack — Freelance & Client Service Booking Portal
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/upeka200163/Simple-Signup-Form?style=for-the-badge" />
-  <img src="https://img.shields.io/github/forks/upeka200163/Simple-Signup-Form?style=for-the-badge" />
-  <img src="https://img.shields.io/github/license/upeka200163/Simple-Signup-Form?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3%20%7C%20Vanilla%20JS-F4C430?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Backend-Node.js%20%7C%20Express-27f383?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Database-MongoDB-0b4dbb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CI%2FCD-GitHub%20Actions%20%7C%20Docker-2d2d3a?style=for-the-badge" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5" />
-  <img src="https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3" />
-  <img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript" />
-</p>
+A full-stack **Freelance & Client Service Booking & Portal System** built around an interactive CSS-drawn **Panda Authentication UI**, featuring JWT authentication, double-booking prevention, live appointment status tracking, an admin control panel, automated CI/CD pipelines, and Docker containerization.
 
 ---
 
-## 📌 About the Project
+## ✨ Key Features
 
-A fun, interactive, and modern **Sign-Up Form** built using **HTML, CSS, and Vanilla JavaScript**.
-This project features a unique **CSS-drawn panda** that reacts to user input — creating an engaging and playful user experience.
-
----
-
-## 🌟 Features
-
-### 🐼 Interactive Animation
-
-* Panda reacts to user actions
-* Covers its eyes when typing in **Password / Confirm Password** fields
-
-### 🎨 Pure CSS Panda
-
-* Entire panda created using **CSS only**
-* No images or external graphics used
-
-### 🎯 Modern UI Design
-
-* Warm yellow background
-* Stylish dark panda theme
-* Clean and minimal layout
-
-### 🐾 Detailed Elements
-
-* Realistic panda paws
-* Smooth animation transitions
-
-### 💻 User-Friendly Form
-
-* Clean registration card
-* Input icons
-* Social login buttons (Facebook & Gmail)
-* “Login Now” toggle
+- **🐼 Interactive Panda Auth UI (`signup.html` & `login.html`):** Pure CSS Panda that covers its eyes when users type passwords, integrated with client-side validation and REST API authentication.
+- **📅 Service Booking Dashboard (`dashboard.html`):** Clients can browse available services, select dates/time slots with automatic double-booking prevention, and submit booking notes.
+- **📊 Live Appointment Status Tracker:** Real-time status badges (`Pending`, `Confirmed`, `Completed`, `Cancelled`) with instant cancellation support for pending bookings.
+- **🛡️ Admin Control Panel (`admin.html`):** Role-based admin portal to view all client bookings and update appointment statuses.
+- **⚙️ Automated CI/CD & Docker:** GitHub Actions pipeline running `htmlhint`, `stylelint`, and `Jest + Supertest` unit tests with in-memory MongoDB, plus multi-container `docker-compose` deployment.
 
 ---
 
-## 📸 Screenshots
+## 🚀 Quick Start
 
-<img width="1281" height="719" alt="Screenshot (196)" src="https://github.com/user-attachments/assets/20ec79c0-992c-420b-b161-7ff5af19c54a" />
-
----
-
-## 🛠️ Technologies Used
-
-* **HTML5** – Structure
-* **CSS3** – Styling & panda design
-* **JavaScript (Vanilla)** – Interactivity
-
----
-
-## 🚀 Installation
-
-### 1. Clone the repository
-
+### Option 1: Run with Docker Compose (Recommended)
 ```bash
-git clone https://github.com/upeka200163/Simple-Signup-Form.git
-```
-
-### 2. Navigate to project folder
-
-```bash
-cd Simple-Signup-Form
-```
-
-### 3. Open the project
-
-```bash
-Open index.html in your browser
-```
-
----
-
-## 💡 How It Works
-
-* JavaScript listens for input focus events
-* When password fields are selected, CSS animations trigger
-* Panda covers its eyes for a fun interaction
-
----
-
-## 🔮 Future Improvements
-
-* 🔐 Form validation
-* 📱 Mobile responsiveness
-* 🌙 Dark mode
-* 🔗 Backend integration
-
----
-
-
-
-
-
+docker-compose up --build
