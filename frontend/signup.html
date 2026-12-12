@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ServiceTrack | Client Sign Up</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="panda-container">
+    <div class="panda" id="panda">
+      <div class="ear left"></div>
+      <div class="ear right"></div>
+      <div class="face">
+        <div class="blush left"></div>
+        <div class="blush right"></div>
+        <div class="eye-patch left"><div class="eyeball"></div></div>
+        <div class="eye-patch right"><div class="eyeball"></div></div>
+        <div class="nose"></div>
+        <div class="mouth"></div>
+      </div>
+      <div class="hand left-hand"></div>
+      <div class="hand right-hand"></div>
+    </div>
+
+    <div class="card">
+      <h2>Create Client Account</h2>
+      <p class="subtitle">Book services &amp; track your appointments</p>
+
+      <div id="alert-box" class="alert hidden"></div>
+
+      <form id="signup-form" novalidate>
+        <div class="field">
+          <i class="fa fa-user"></i>
+          <input type="text" id="fullName" name="fullName" placeholder="Enter Your Full Name" required>
+        </div>
+
+        <div class="field">
+          <i class="fa fa-envelope"></i>
+          <input type="email" id="email" name="email" placeholder="Enter Email Address" required>
+        </div>
+
+        <div class="field">
+          <i class="fa fa-phone"></i>
+          <input type="tel" id="phone" name="phone" placeholder="Enter Phone Number (e.g., 0771234567)" required>
+        </div>
+
+        <div class="field">
+          <i class="fa fa-lock"></i>
+          <input type="password" id="password" name="password" class="password-trigger" placeholder="Create Password (min 6 chars)" required>
+        </div>
+
+        <div class="field">
+          <i class="fa fa-lock"></i>
+          <input type="password" id="confirmPassword" name="confirmPassword" class="password-trigger" placeholder="Confirm Password" required>
+        </div>
+
+        <button type="submit" class="signup-btn" id="submit-btn">SIGN UP</button>
+      </form>
+
+      <p class="or">Or Continue with</p>
+
+      <div class="social">
+        <button type="button" class="fb"><i class="fab fa-facebook-f"></i> Facebook</button>
+        <button type="button" class="gm"><i class="fa fa-envelope"></i> Google</button>
+      </div>
+
+      <p class="login-text">Already have an account? <a href="login.html">Login Now</a></p>
+
+      <div class="feet-container">
+        <div class="foot"><div class="toes"></div></div>
+        <div class="foot"><div class="toes"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

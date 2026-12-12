@@ -29,6 +29,7 @@ jobs:
       - name: Verify Core Frontend Files Exist
         run: |
           test -f frontend/signup.html
+          test -f frontend/login.html
           test -f frontend/style.css
           test -f frontend/script.js
           echo "All core frontend files verified successfully!"
@@ -46,10 +47,8 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Check Backend Setup
+      - name: Install & Test Backend
         run: |
-          if [ -d "backend" ] && [ -f "backend/package.json" ]; then
-            cd backend && npm install && npm test
-          else
-            echo "Backend directory not initialized yet - skipping until PR #3."
-          fi
+          cd backend
+          npm install
+          npm test

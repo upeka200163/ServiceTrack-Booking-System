@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ServiceTrack | Admin Control Panel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="brand">
+      <span class="panda-badge">🐼</span>
+      <div>
+        <h1>ServiceTrack Admin</h1>
+        <small>Appointment &amp; Service Operations</small>
+      </div>
+    </div>
+    <div class="nav-user">
+      <span id="admin-name">Admin</span>
+      <button type="button" id="logout-btn" class="logout-btn">
+        <i class="fa fa-sign-out-alt"></i> Logout
+      </button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="admin-alert" class="alert hidden"></div>
+
+    <section class="panel">
+      <div class="tracker-header">
+        <div>
+          <h2><i class="fa fa-shield-alt"></i> All Client Service Bookings</h2>
+          <p class="panel-sub">Approve, complete, or manage incoming client appointments</p>
+        </div>
+        <button type="button" id="refresh-all-btn" class="icon-btn" title="Refresh Bookings">
+          <i class="fa fa-sync-alt"></i>
+        </button>
+      </div>
+
+      <div class="stats-bar">
+        <div class="stat-box">
+          <span id="total-all">0</span>
+          <small>Total Bookings</small>
+        </div>
+        <div class="stat-box pending">
+          <span id="pending-all">0</span>
+          <small>Pending Approval</small>
+        </div>
+        <div class="stat-box confirmed">
+          <span id="confirmed-all">0</span>
+          <small>Confirmed</small>
+        </div>
+      </div>
+
+      <div id="admin-bookings-list" class="bookings-list">
+        <p class="empty-state">Loading all client bookings...</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
